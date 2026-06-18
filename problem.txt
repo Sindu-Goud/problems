@@ -1,0 +1,18 @@
+1.Create a list of numbers (1 through 10) and use the append method to add the number 11 to the end of the list.
+2.Use the insert method to place the number 0 at the beginning of the list.
+
+3.Use the remove method to delete the number 5 from the list, then print the updated list to verify the changes.
+# Create a list of numbers from 1 to 10
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+# Append 11 to the end of the list
+numbers.append(11)
+
+# Insert 0 at the beginning of the list
+numbers.insert(0, 0)
+
+# Remove the number 5 from the list
+numbers.remove(5)
+
+# Print the updated list
+print("Updated List:", numbers)
